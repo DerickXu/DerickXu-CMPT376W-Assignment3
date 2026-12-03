@@ -21,4 +21,4 @@ The software scans your log, fixes mistakes, and shows you what went wrong. You 
 
 ## Questions
 
-For bug reporting [please open a GitHub ticket](docs/INSTALL.md).
+Email the loglens.support@example.com for general support. See [LogLens Installation and Usage Guide](docs/INSTALL.md) for bug reporting.
