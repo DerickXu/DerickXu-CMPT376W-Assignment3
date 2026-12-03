@@ -11,13 +11,13 @@ LogLens (`v1.0`) is a local command line Python tool for parsing system log file
 
 For installation, beginning steps, and troubleshooting, see [LogLens Installation and Usage Guide](docs/INSTALL.md).
 
-## Using the program
+## Quick Start
 
-Run the following command after you have found the correct folder:
+LogLens (`v1.0`) is a standalone Python tool. Pass the CSV log file and optionally the severity level.
 
-`loglens --input mylog.csv --severity error`
+`python loglens.py --file mylog.csv --severity error`
 
-The software scans your log, fixes mistakes, and shows you what went wrong. You will see a number once it is finished. You can also run it on real production files without worrying about any side effects.
+
 
 ## Questions
 
