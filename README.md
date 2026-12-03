@@ -15,9 +15,9 @@ For installation, beginning steps, and troubleshooting, see [LogLens Installatio
 
 LogLens (`v1.0`) is a standalone Python tool. Pass the CSV log file and optionally the severity level.
 
-`python loglens.py --file mylog.csv --severity error`
-
-
+```bash
+python loglens.py --file data/sample_logs.csv --level ERROR
+```
 
 ## Questions
 
