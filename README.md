@@ -21,4 +21,4 @@ The software scans your log, fixes mistakes, and shows you what went wrong. You 
 
 ## Questions
 
-Email the loglens.support@example.com for general support. See [LogLens Installation and Usage Guide](docs/INSTALL.md) for bug reporting.
+Email the loglens.support@example.com for general support. See [Problem and Bug Reporting](docs/INSTALL.md#Problem-and-Bug-Reporting).
