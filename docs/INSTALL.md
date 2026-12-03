@@ -13,17 +13,25 @@ Select the green **Code** button and then select **Download ZIP**. Wait until th
 
 ## Step (2) Navigate to LogLens Repository
 
-Open the command line interface. and navigate to the root of the extracted folder.
+Open the command line interface.
 * Terminal for MacOS/Linux
 * Command Prompt/PowerShell for Windows 10 or later
+
+Navigate to the root of the extracted folder.
 
 ```bash
 cd path/to/extracted/loglens
 ```
 ## Step (3) Run LogLens
 
-### Demonstrate with provided sample CSV file `data/sample_logs.csv`.
+### Demonstration with provided sample CSV file `data/sample_logs.csv`.
 
 ```bash
 python loglens.py --file data/sample_logs.csv --level ERROR
+```
+
+### Pass the relative or absolute file path to your CSV log file.
+
+```bash
+python python loglens.py --file path/to/logs.csv --level ERROR
 ```
