@@ -29,7 +29,7 @@ cd path/to/extracted/loglens
 ```bash
 python loglens.py --file data/sample_logs.csv --level ERROR
 ```
-Output
+output:
 
 ```text
 Records matching ERROR: 2
@@ -40,3 +40,6 @@ Records matching ERROR: 2
 ```bash
 python python loglens.py --file path/to/logs.csv --level ERROR
 ```
+## Problem and Bug Reporting
+
+Open a GitHub issue if you encounter a bug or problem. **DO NOT** upload raw CSV file logs. Please provide a minimal, redacted/sanitized CSV file to demonstrate the issue, if necessary. 
