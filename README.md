@@ -14,6 +14,7 @@ For installation, beginning steps, and troubleshooting, see [LogLens Installatio
 ## Quick Start
 
 LogLens (`v1.0`) is a standalone Python tool. Pass the CSV log file and optionally the severity level.
+See the [Fact Sheet](docs/FACT_SHEET.md) for all possible flags and usages.
 
 ```bash
 python loglens.py --file data/sample_logs.csv --level ERROR
