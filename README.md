@@ -1,10 +1,10 @@
-# LogLens - find all your log problems fast
+# LogLens
 
-LogLens is a really simple program that tells you what's happening in your logs. It is useful for developers, IT staff, customers, and anybody who has a computer. You don't really need to know anything about log files to get started. It finds problems in your files, so you can use it to make decisions about your system. Your data is always 100% secure.
+LogLens (`v1.0`) is a local command line Python tool for parsing system log files.
+ 
+## Requirements
 
-## Requirements and things
-
-You need Python. Most computers already have it, and version 3.6 or later should be good enough. It works on Windows, Mac, and Linux. Other than that, there is not much to know.
+Requires Python 3.10 or newer.
 
 ## Get started
 
