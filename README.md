@@ -9,7 +9,7 @@ LogLens (`v1.0`) is a local command line Python tool for parsing system log file
 
 ## Getting Started
 
-For installation, beginning steps, and troubleshooting, see [LogLens Installation and Usage GUide](docs/INSTALL.md).
+For installation, beginning steps, and troubleshooting, see [LogLens Installation and Usage Guide](docs/INSTALL.md).
 
 ## Using the program
 
