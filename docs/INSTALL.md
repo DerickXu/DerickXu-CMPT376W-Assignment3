@@ -5,7 +5,7 @@ An installation and usage guide for **LogLens** (`v1.0`). Technical experience w
 ## Requirements
 
 * **Python 3.10 or newer**
-* **Valid CSV log file** CSV log file with column headers `timestamp`, `level`, and `message`. See `data/sample_logs.csv` for an example.
+* **Valid CSV log file** with column headers `timestamp`, `level`, and `message`. See `data/sample_logs.csv` for an example.
 
 ## Step (1) Obtain the Repository
 
@@ -28,6 +28,11 @@ cd path/to/extracted/loglens
 
 ```bash
 python loglens.py --file data/sample_logs.csv --level ERROR
+```
+Output
+
+```text
+Records matching ERROR: 2
 ```
 
 ### Pass the relative or absolute file path to your CSV log file.
