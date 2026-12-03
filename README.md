@@ -4,11 +4,12 @@ LogLens (`v1.0`) is a local command line Python tool for parsing system log file
  
 ## Requirements
 
-Requires Python 3.10 or newer.
+* **Python 3.10 or newer**
+* **Valid CSV log file** with column headers `timestamp`, `level`, and `message`. See `data/sample_logs.csv` for an example.
 
-## Get started
+## Getting Started
 
-First, get the project files from GitHub. Then install the program using `pip install log-lens` and run it by typing `loglens`. If you can't make it work, see docs/INSTALL.md. You probably won't need those instructions.
+For installation, beginning steps, and troubleshooting, see [LogLens Installation and Usage GUide](docs/INSTALL.md).
 
 ## Using the program
 
