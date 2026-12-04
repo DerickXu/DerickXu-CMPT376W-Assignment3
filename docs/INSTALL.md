@@ -38,7 +38,7 @@ Records matching ERROR: 2
 ### Pass the relative or absolute file path to your CSV log file.
 
 ```bash
-python python loglens.py --file path/to/logs.csv --level ERROR
+python loglens.py --file path/to/logs.csv --level ERROR
 ```
 ## Problem and Bug Reporting
 
