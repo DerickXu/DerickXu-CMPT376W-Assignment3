@@ -1,6 +1,6 @@
 # LogLens
 
-LogLens (`v1.0`) is a local command line Python tool for parsing system log files.
+LogLens (`v1.0`) is a local command line Python tool for parsing system log files. It counts records by log level, and it will not diagnose or fix system failures.
  
 ## Requirements
 
