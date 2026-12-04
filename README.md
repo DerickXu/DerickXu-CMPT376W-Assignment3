@@ -22,4 +22,4 @@ python loglens.py --file data/sample_logs.csv --level ERROR
 
 ## Questions
 
-Email the loglens.support@example.com for general support. See [Problem and Bug Reporting](docs/INSTALL.md#Problem-and-Bug-Reporting).
+See [Problem and Bug Reporting](docs/INSTALL.md#Problem-and-Bug-Reporting).
